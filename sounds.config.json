@@ -3,7 +3,8 @@
     {
       "file": "metalpipe.mp3",
       "name": "metal pipe",
-      "image": "images/metalpipe.png"
+      "image": "images/metalpipe.png",
+      "gain": 1.4
     },
     {
       "file": "supercellintro.mp3",
@@ -23,7 +24,8 @@
     {
       "file": "buzzer.mp3",
       "name": "LIE",
-      "image": "images/truth-lie.png"
+      "image": "images/truth-lie.png",
+      "gain": 1.4
     },
     {
       "file": "it-dont-make-u-nun.mp3",

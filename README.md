@@ -35,6 +35,8 @@ For custom labels, categories, or image paths, edit **sounds.config.json**:
 }
 ```
 
+Optional per-sound `gain` in sounds.config.json adjusts playback level. A gain of `1.4` boosts that sound by 40% in both the regular and MIDI views.
+
 Image paths are relative to this repository. Audio file names can include spaces and Unicode. Renaming an audio file changes its identity. MIDI starting-note preferences are stored in each browser.
 
 The board contains the supplied MP3s and their matching images. No demo sounds are included; an empty audio folder produces an empty board.

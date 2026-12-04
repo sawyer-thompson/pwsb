@@ -29,6 +29,9 @@ export async function createCatalog(root) {
   const catalog = [];
   for (const file of entries) {
     const overrides = config.sounds.find(sound => sound.file === file) || {};
+    if (overrides.gain !== undefined && (!Number.isFinite(overrides.gain) || overrides.gain <= 0 || overrides.gain > 4)) {
+      throw new Error(`Gain for ${file} must be a number greater than 0 and at most 4.`);
+    }
     const stem = file.replace(/\.mp3$/i, '');
     let image = 'images/default.svg';
     if (overrides.image) {
@@ -41,7 +44,7 @@ export async function createCatalog(root) {
       }
     }
     const inferredName = path.posix.basename(stem).replace(/[-_]+/g, ' ').replace(/\b\w/g, letter => letter.toUpperCase());
-    catalog.push({ id: `audio:${file}`, name: typeof overrides.name === 'string' && overrides.name.trim() ? overrides.name.trim() : inferredName, src: urlPath(`audio/${file}`), image: urlPath(image), ...(typeof overrides.category === 'string' ? { category: overrides.category } : {}) });
+    catalog.push({ id: `audio:${file}`, name: typeof overrides.name === 'string' && overrides.name.trim() ? overrides.name.trim() : inferredName, src: urlPath(`audio/${file}`), image: urlPath(image), ...(typeof overrides.category === 'string' ? { category: overrides.category } : {}), ...(overrides.gain !== undefined ? { gain: overrides.gain } : {}) });
   }
   return catalog;
 }

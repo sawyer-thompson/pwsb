@@ -9,7 +9,8 @@
     "id": "audio:buzzer.mp3",
     "name": "LIE",
     "src": "audio/buzzer.mp3",
-    "image": "images/truth-lie.png"
+    "image": "images/truth-lie.png",
+    "gain": 1.4
   },
   {
     "id": "audio:cartoon-fall.mp3",
@@ -45,7 +46,8 @@
     "id": "audio:metalpipe.mp3",
     "name": "metal pipe",
     "src": "audio/metalpipe.mp3",
-    "image": "images/metalpipe.png"
+    "image": "images/metalpipe.png",
+    "gain": 1.4
   },
   {
     "id": "audio:ohhhmygod.mp3",

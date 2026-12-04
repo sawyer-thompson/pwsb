@@ -100,7 +100,7 @@ async function play(sound) {
     const audio = audioContext();
     await audio.resume();
     if (!buffers.has(sound.src)) {
-      const pending = fetch(sound.src).then(response => {
+      const pending = fetch(sound.src, { cache: 'no-cache' }).then(response => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         return response.arrayBuffer();
       }).then(data => audio.decodeAudioData(data)).catch(error => { buffers.delete(sound.src); throw error; });
@@ -116,7 +116,7 @@ async function play(sound) {
     const source = audio.createBufferSource();
     const gain = audio.createGain();
     source.buffer = buffer;
-    gain.gain.value = 1;
+    gain.gain.value = sound.gain ?? 1;
     source.connect(gain).connect(master);
     voices.set(source, { source, gain, sound });
     source.onended = () => { voices.delete(source); source.disconnect(); gain.disconnect(); updatePlayback(); };
@@ -271,7 +271,7 @@ $('#midi-connect').addEventListener('click', async () => {
 });
 
 try {
-  const response = await fetch('sounds.json');
+  const response = await fetch('sounds.json', { cache: 'no-cache' });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const catalog = await response.json();
   if (!Array.isArray(catalog) || catalog.some(sound => !sound.id || !sound.name || !sound.src)) throw new Error('Invalid catalog');

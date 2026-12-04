@@ -37,12 +37,13 @@ test('custom metadata overrides names and images without changing audio IDs', as
   const root = await fixture(t);
   await writeFile(path.join(root, 'audio/a.mp3'), 'test audio');
   await writeFile(path.join(root, 'images/custom.png'), 'test image');
-  await writeFile(path.join(root, 'sounds.config.json'), JSON.stringify({ sounds: [{ file: 'a.mp3', name: 'The Inside Joke', image: 'images/custom.png', category: 'The group' }] }));
+  await writeFile(path.join(root, 'sounds.config.json'), JSON.stringify({ sounds: [{ file: 'a.mp3', name: 'The Inside Joke', image: 'images/custom.png', category: 'The group', gain: 1.4 }] }));
   const [sound] = await createCatalog(root);
   assert.equal(sound.id, 'audio:a.mp3');
   assert.equal(sound.name, 'The Inside Joke');
   assert.equal(sound.image, 'images/custom.png');
   assert.equal(sound.category, 'The group');
+  assert.equal(sound.gain, 1.4);
 });
 test('invalid metadata fails the build with an actionable error', async t => {
   const root = await fixture(t);
