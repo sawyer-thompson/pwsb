@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Purdue's Worst Soundboard. Tap a sound, or plug in a MIDI keyboard.">
+  <title>purdue's worst soundboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#sound-grid">Skip to sounds</a>
+  <div class="app">
+    <header class="masthead">
+      <h1 class="site-title">purdue's worst soundboard</h1>
+      <div class="header-actions">
+        <button id="midi-toggle" class="button keyboard-toggle midi-only" aria-label="MIDI keyboard" title="MIDI keyboard" aria-expanded="false" aria-controls="midi-panel"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M8 5v14M13 5v14M18 5v14M6 5v7M11 5v7M16 5v7"/></svg></button>
+      </div>
+    </header>
+    <main>
+      <section id="midi-panel" class="midi-panel midi-only" hidden aria-labelledby="midi-title">
+        <div class="midi-heading"><div><h2 id="midi-title">midi keyboard</h2><p id="midi-status">Connect a MIDI keyboard to trigger the board.</p></div><button id="midi-connect" class="button button-dark">Connect keyboard</button></div>
+        <div class="midi-settings">
+          <label>Input <select id="midi-input" aria-label="MIDI input"><option value="">No keyboard connected</option></select></label>
+          <label>First note <select id="midi-base"><option value="36">C2</option><option value="48">C3</option><option value="60" selected>C4</option><option value="72">C5</option></select></label>
+          <button id="midi-learn" class="text-button">Learn first note</button>
+          <label>Sound bank <select id="midi-bank"><option value="0">1–12</option></select></label>
+        </div>
+        <div class="keyboard-scroll"><div id="piano" class="piano" aria-label="MIDI keyboard sound assignments"></div></div>
+        <p class="midi-hint">Click a key or its image to preview. Every key plays its full sound at full volume.</p>
+      </section>
+      <section class="board" aria-label="Soundboard">
+        <div id="sound-grid" class="sound-grid" tabindex="-1"></div>
+        <div id="empty-state" class="empty-state" hidden><h2 id="empty-title">Nothing making noise here.</h2><p id="empty-description">Drop MP3 files into the audio folder.</p><button id="retry" class="button" hidden>Retry</button></div>
+      </section>
+    </main>
+  </div>
+  <div id="announcement" role="status" class="sr-only" aria-live="polite"></div><div id="toast" class="toast" role="alert" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+dist/
+node_modules/
+.impeccable/
+*.log
+
+.publish/

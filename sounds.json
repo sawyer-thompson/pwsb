@@ -1,0 +1,68 @@
+[
+  {
+    "id": "audio:bruh.mp3",
+    "name": "bruh",
+    "src": "audio/bruh.mp3",
+    "image": "images/bruh.png"
+  },
+  {
+    "id": "audio:buzzer.mp3",
+    "name": "LIE",
+    "src": "audio/buzzer.mp3",
+    "image": "images/truth-lie.png"
+  },
+  {
+    "id": "audio:cartoon-fall.mp3",
+    "name": "cartoon fall",
+    "src": "audio/cartoon-fall.mp3",
+    "image": "images/cartoon-fall.png"
+  },
+  {
+    "id": "audio:clown-horn-honks.mp3",
+    "name": "clown horn",
+    "src": "audio/clown-horn-honks.mp3",
+    "image": "images/clown-horn.png"
+  },
+  {
+    "id": "audio:crickets.mp3",
+    "name": "crickets",
+    "src": "audio/crickets.mp3",
+    "image": "images/crickets.png"
+  },
+  {
+    "id": "audio:gun-shot-meme.mp3",
+    "name": "gun",
+    "src": "audio/gun-shot-meme.mp3",
+    "image": "images/gun-shot-meme.png"
+  },
+  {
+    "id": "audio:it-dont-make-u-nun.mp3",
+    "name": "it dont make u a nun",
+    "src": "audio/it-dont-make-u-nun.mp3",
+    "image": "images/it-dont-make-u-nun.png"
+  },
+  {
+    "id": "audio:metalpipe.mp3",
+    "name": "metal pipe",
+    "src": "audio/metalpipe.mp3",
+    "image": "images/metalpipe.png"
+  },
+  {
+    "id": "audio:ohhhmygod.mp3",
+    "name": "ohhh my god",
+    "src": "audio/ohhhmygod.mp3",
+    "image": "images/ohhhmygod.png"
+  },
+  {
+    "id": "audio:supercellintro.mp3",
+    "name": "supercell intro",
+    "src": "audio/supercellintro.mp3",
+    "image": "images/supercellintro.png"
+  },
+  {
+    "id": "audio:vineboom.mp3",
+    "name": "vine boom",
+    "src": "audio/vineboom.mp3",
+    "image": "images/vineboom.png"
+  }
+]

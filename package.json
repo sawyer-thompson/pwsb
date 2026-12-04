@@ -1,0 +1,13 @@
+{
+  "name": "pwsb",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Purdue's Worst Soundboard",
+  "scripts": {
+    "start": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node --check app.js && node --check scripts/catalog.mjs && node --check scripts/build.mjs && node --check scripts/dev.mjs",
+    "test": "node --test tests/catalog.test.mjs"
+  }
+}

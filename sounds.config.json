@@ -1,0 +1,59 @@
+{
+  "sounds": [
+    {
+      "file": "metalpipe.mp3",
+      "name": "metal pipe",
+      "image": "images/metalpipe.png"
+    },
+    {
+      "file": "supercellintro.mp3",
+      "name": "supercell intro",
+      "image": "images/supercellintro.png"
+    },
+    {
+      "file": "ohhhmygod.mp3",
+      "name": "ohhh my god",
+      "image": "images/ohhhmygod.png"
+    },
+    {
+      "file": "vineboom.mp3",
+      "name": "vine boom",
+      "image": "images/vineboom.png"
+    },
+    {
+      "file": "buzzer.mp3",
+      "name": "LIE",
+      "image": "images/truth-lie.png"
+    },
+    {
+      "file": "it-dont-make-u-nun.mp3",
+      "name": "it dont make u a nun",
+      "image": "images/it-dont-make-u-nun.png"
+    },
+    {
+      "file": "gun-shot-meme.mp3",
+      "name": "gun",
+      "image": "images/gun-shot-meme.png"
+    },
+    {
+      "file": "bruh.mp3",
+      "name": "bruh",
+      "image": "images/bruh.png"
+    },
+    {
+      "file": "cartoon-fall.mp3",
+      "name": "cartoon fall",
+      "image": "images/cartoon-fall.png"
+    },
+    {
+      "file": "clown-horn-honks.mp3",
+      "name": "clown horn",
+      "image": "images/clown-horn.png"
+    },
+    {
+      "file": "crickets.mp3",
+      "name": "crickets",
+      "image": "images/crickets.png"
+    }
+  ]
+}
