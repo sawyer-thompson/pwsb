@@ -2,7 +2,7 @@
 
 Current direction comes directly from the user's UI requests; do not run Impeccable for this project.
 
-- Comic Sans MS throughout, with Comic Sans and cursive fallbacks.
+- The supplied Comic Sans MS Bold TTF is self-hosted as PWSB Comic Sans through @font-face, with no local() or OS Comic Sans dependency. All interface text uses the supplied bold font.
 - Pure black page background; opaque #202020 sound boxes.
 - Centered, lowercase, one-line top heading: purdue's worst soundboard.
 - Each sound box contains its image and one centered white title, without secondary labels.

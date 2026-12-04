@@ -1,5 +1,6 @@
+@font-face{font-family:'PWSB Comic Sans';src:url('fonts/comic-sans-ms-bold.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
 *{box-sizing:border-box}
-:root{font-family:'Comic Sans MS','Comic Sans',cursive;color:#fff;background:#000;color-scheme:dark;--line:#383838}
+:root{font-family:'PWSB Comic Sans',sans-serif;font-weight:700;font-synthesis:none;color:#fff;background:#000;color-scheme:dark;--line:#383838}
 body{margin:0;background:#000}
 button,input,select,code,kbd,output{font:inherit}
 button{cursor:pointer;color:inherit}

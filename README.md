@@ -85,4 +85,4 @@ MIDI requires HTTPS (provided by GitHub Pages) or localhost and browser permissi
 - `Tab` navigates controls; `Enter` or `Space` plays a focused pad.
 - Visible focus rings, labeled buttons, playback announcements, and reduced-motion support are included.
 
-The interface requests Comic Sans MS, with Comic Sans and cursive fallbacks on devices where it is not installed. The site is unofficial and not affiliated with Purdue University.
+The interface uses the supplied Comic Sans MS Bold TTF, served locally from fonts/comic-sans-ms-bold.ttf through a custom font family. It does not depend on Comic Sans being installed on the visitor’s device. The site is unofficial and not affiliated with Purdue University.
